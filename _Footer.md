@@ -1,5 +1,3 @@
-![](https://i.imgur.com/gh7oJ1U.png)
-#  
 ## Are there any planned additions to the client?
 Actually, there will be!
 
